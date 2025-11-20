@@ -1,0 +1,166 @@
+/* Modern Tours App CSS */
+
+body {
+  background: #FFFFFF;
+  color: #001F3F;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  min-height: 100vh;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 0 4rem 0;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.title h2 {
+  font-size: 2.5rem;
+  color: #001F3F;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  letter-spacing: 2px;
+}
+
+.title-underline {
+  width: 5rem;
+  height: 0.3rem;
+  background: #FFD700;
+  margin: 0 auto 1.5rem auto;
+  border-radius: 2px;
+}
+
+.tours {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.single-tour {
+  background: #FFFFFF;
+  border-radius: 1.2rem;
+  box-shadow: 0 4px 32px 0 rgba(0,31,63,0.08), 0 1.5px 6px 0 #FFD70033;
+  overflow: hidden;
+  transition: box-shadow 0.3s, transform 0.3s;
+  border: 2px solid #FFD70022;
+  display: flex;
+  flex-direction: column;
+}
+
+.single-tour:hover {
+  box-shadow: 0 8px 40px 0 rgba(0,31,63,0.16), 0 2px 8px 0 #FFD70055;
+  transform: translateY(-6px) scale(1.02);
+  border-color: #FFD700;
+}
+
+.img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 3px solid #FFD700;
+}
+
+.tour-price {
+  background: #FFD700;
+  color: #001F3F;
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 0.5rem 1.2rem;
+  border-radius: 0 0 1.2rem 0;
+  position: absolute;
+  top: 0.8rem;
+  right: 0.8rem;
+  margin: 0;
+  box-shadow: 0 6px 18px rgba(0,31,63,0.18);
+}
+
+.tour-info {
+  padding: 1.5rem 1.2rem 1.2rem 1.2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tour-info h5 {
+  font-size: 1.3rem;
+  color: #001F3F;
+  margin: 0 0 0.7rem 0;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.tour-info p {
+  color: #333;
+  font-size: 1rem;
+  margin: 0 0 1.2rem 0;
+  line-height: 1.6;
+}
+
+.loading {
+  border: 6px solid #FFD70033;
+  border-top: 6px solid #FFD700;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+  margin: 4rem auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* New: controls and buttons */
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  background: #001F3F;
+  color: #FFFFFF;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,31,63,0.12); }
+
+.btn.refresh { background: linear-gradient(90deg,#001F3F,#003060); padding: 0.5rem 1rem; }
+.btn.remove { background: transparent; color: #FF3B3B; border: 1px solid #FF3B3B; padding: 0.45rem 0.8rem; border-radius: 6px; }
+
+.count { color: #001F3F; font-weight: 600; }
+
+/* Image wrapper for price overlay */
+.img-wrap { position: relative; }
+
+.single-tour .img { height: 220px; display: block; width: 100%; }
+
+.read-more { background: none; border: none; color: #FFD700; cursor: pointer; font-weight: 700; margin-left: 0.4rem; }
+
+.tour-actions { margin-top: 0.8rem; display: flex; gap: 0.6rem; }
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .img { height: 160px; }
+  .title h2 { font-size: 1.8rem; }
+}

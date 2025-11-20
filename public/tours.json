@@ -1,0 +1,30 @@
+[
+  {
+    "id": "rec1JZlfCIBOPdcT2",
+    "name": "Coastal Explorer",
+    "info": "Explore scenic coastlines, hidden bays, and charming seaside towns with guided walks, lighthouse visits, and local cuisine tastings. Expect sea salt breezes, maritime legends, and a relaxed pace that lets you soak in the horizon.",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80",
+    "price": 249
+  },
+  {
+    "id": "rec2KZlfCIBOPdcT3",
+    "name": "Mountain Retreat",
+    "info": "A rejuvenating escape to the mountains with cozy lodges, sunrise hikes, forest baths, and stargazing. Reconnect with slow rhythms, sample hearty local fare, and follow gentle trails that reveal panoramic views and hidden waterfalls.",
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1000&q=80",
+    "price": 399
+  },
+  {
+    "id": "rec3LZlfCIBOPdcT4",
+    "name": "City Culture Highlights",
+    "info": "Discover museums, street food, and nightlife on a curated city tour that blends history, contemporary art, and culinary discoveries. Walkable neighborhoods, secret courtyards, and rooftop views await for an immersive urban weekend.",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1000&q=80",
+    "price": 179
+  },
+  {
+    "id": "rec4MZlfCIBOPdcT5",
+    "name": "Safari Adventure",
+    "info": "A wildlife-focused journey with expert guides, game drives, and photography workshops in open reserves. Expect dawn drives, intimate encounters with wildlife at a distance that respects habitats, and evenings around campfires sharing stories.",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80",
+    "price": 999
+  }
+]
