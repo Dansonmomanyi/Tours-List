@@ -5,7 +5,7 @@ const Tour = ({ id, image, info, name, price, removeTour }) => {
 
     const toggleRead = () => setReadMore(prev => !prev);
 
-    const shortInfo = info.length > 100 ? info.slice(0, 100) + '...' : info;
+    const shortInfo = info.length > 70 ? info.slice(0, 70) + '...' : info;
 
     return (
         <article className='single-tour'>
@@ -17,7 +17,7 @@ const Tour = ({ id, image, info, name, price, removeTour }) => {
                 <h5>{name}</h5>
                 <p>
                     {readMore ? info : shortInfo}
-                    {info.length > 100 && (
+                    {info.length > 70 && (
                         <button className='read-more' onClick={toggleRead}>
                             {readMore ? ' Show less' : ' Read more'}
                         </button>
